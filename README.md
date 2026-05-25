@@ -208,9 +208,6 @@ Planned and executed multi-channel digital marketing campaigns with data-driven 
 **Master of Science – Data Science**
 Chandigarh University (Online) | Jan 2026 – Oct 2029 (Expected)
 
-**Bachelor of Engineering – Computer Science**
-PSG College of Technology | 2013 – Apr 2017 | First Class, CGPA: 7.62
-
 ---
 
 ## GitHub Activity
