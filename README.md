@@ -180,7 +180,7 @@ Corporate sprint-based environment, stakeholder reporting excellence
 ## Professional Experience
 
 ### Data Analyst Intern
-**Analytics Career Connect** | Feb 2026 – Present | India
+**Analytics Career Connect** | Feb 2026 – Aug 2026 | India
 
 Building interactive dashboards and automating reporting workflows in a corporate sprint-based environment. Translating complex datasets into clear business insights for stakeholders.
 
